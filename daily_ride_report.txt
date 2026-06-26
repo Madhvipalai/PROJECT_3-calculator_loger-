@@ -1,0 +1,7 @@
+===== DAILY RIDE REPORT =====
+
+ytdf | Standard | 30.0 km | Fare: Rs. 360.00
+
+=============================
+Total Trips: 1
+Total Revenue: Rs. 360.00
